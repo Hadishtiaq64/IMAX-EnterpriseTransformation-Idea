@@ -2,7 +2,6 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Zap, Send, Clock, FileText, Loader2, AlertTriangle, CheckCircle2 } from 'lucide-react';
 import { useAppContext } from '../context/AppContext';
-import type { AITool } from '../types';
 
 interface ModelConfig {
   id: string;
@@ -70,7 +69,7 @@ export const MODELS: ModelConfig[] = [
             headers: {
               'Content-Type': 'application/json',
               Authorization: `Bearer ${apiKey}`,
-            },
+            } as Record<string, string>,
             body: JSON.stringify({
               model: 'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free', // Free Nvidia model on OpenRouter
               messages: [{ role: 'user', content: prompt }],
@@ -82,7 +81,7 @@ export const MODELS: ModelConfig[] = [
         url: `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${apiKey}`,
         init: {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers: { 'Content-Type': 'application/json' } as Record<string, string>,
           body: JSON.stringify({
             contents: [{ parts: [{ text: prompt }] }],
           }),
@@ -161,7 +160,7 @@ function getApiKey(envKey: string): string {
 }
 
 export default function LiveTest() {
-  const { state, dispatch } = useAppContext();
+  const { dispatch } = useAppContext();
   const [prompt, setPrompt] = useState('');
   const [results, setResults] = useState<ModelResult[]>([]);
   const [isRunning, setIsRunning] = useState(false);

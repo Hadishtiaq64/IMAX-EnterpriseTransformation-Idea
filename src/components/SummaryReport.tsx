@@ -29,7 +29,7 @@ export default function SummaryReport() {
   // Simple markdown renderer
   const renderMarkdown = (md: string) => {
     const lines = md.split('\n');
-    const elements: JSX.Element[] = [];
+    const elements: any[] = [];
     let listItems: string[] = [];
     let listType: 'ul' | 'ol' | null = null;
 

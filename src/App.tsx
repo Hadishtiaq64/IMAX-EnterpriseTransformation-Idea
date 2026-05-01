@@ -11,10 +11,6 @@ import type { TabId } from './types';
 function AppContent() {
   const [activeTab, setActiveTab] = useState<TabId>('livetest');
 
-  const handleNavigateToCompare = () => {
-    setActiveTab('compare');
-  };
-
   return (
     <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
       <Header activeTab={activeTab} onTabChange={setActiveTab} />
@@ -36,7 +32,7 @@ function AppContent() {
             exit={{ opacity: 0, y: -12 }}
             transition={{ duration: 0.25 }}
           >
-            {activeTab === 'livetest' && <LiveTest onNavigateToCompare={handleNavigateToCompare} />}
+            {activeTab === 'livetest' && <LiveTest />}
             {activeTab === 'compare' && <ComparisonDashboard />}
             {activeTab === 'report' && <SummaryReport />}
           </motion.div>
