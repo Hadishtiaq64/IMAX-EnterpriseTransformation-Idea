@@ -101,7 +101,7 @@ export const MODELS: ModelConfig[] = [
   },
   {
     id: 'groq',
-    name: 'Llama 3.3 70B',
+    name: 'GPT OSS 120B',
     provider: 'Groq',
     color: '#f55036',
     envKey: 'VITE_GROQ_API_KEY',
@@ -115,9 +115,9 @@ export const MODELS: ModelConfig[] = [
           Authorization: `Bearer ${apiKey}`,
         },
         body: JSON.stringify({
-          model: 'llama-3.3-70b-versatile',
+          model: 'openai/gpt-oss-120b',
           messages: [{ role: 'user', content: prompt }],
-          max_tokens: 1024,
+          max_tokens: 2048,
         }),
       },
     }),

@@ -51,12 +51,12 @@ export const sampleTools: AITool[] = [
   },
   {
     id: 'sample-groq',
-    name: 'Groq (Llama 3.3 70B)',
+    name: 'Groq (GPT OSS 120B)',
     category: 'text-generation',
     costTier: 'free',
     url: 'https://groq.com',
     description:
-      'Ultra-low latency inference engine running Meta\'s Llama 3.3 70B model. Ideal for applications requiring instantaneous text generation.',
+      'Ultra-low latency inference engine running OpenAI\'s open-weight GPT OSS 120B model. Ideal for applications requiring instantaneous text generation.',
     scores: {
       accuracy: 4,
       easeOfIntegration: 5,
