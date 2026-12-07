@@ -30,7 +30,7 @@ export default function ExportShare({ report, reportRef }: ExportShareProps) {
   };
 
   const handleCopyMarkdown = async () => {
-    const md = `# AI Tool Evaluation Report\n\n**Prepared for:** IMAX Corporation\n**Prepared by:** Abdul-Hadi Ishtiaq\n**Date:** ${new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}\n\n---\n\n${report}`;
+    const md = `# AI Tool Evaluation Report\n\n**Prepared for:** TMX Corporation\n**Prepared by:** Abdul-Hadi Ishtiaq\n**Date:** ${new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}\n\n---\n\n${report}`;
     try {
       await navigator.clipboard.writeText(md);
       setCopiedToast(true);
@@ -58,7 +58,7 @@ export default function ExportShare({ report, reportRef }: ExportShareProps) {
 
       const opt = {
         margin: [0.75, 0.75, 0.75, 0.75] as [number, number, number, number],
-        filename: 'IMAX_AI_Tool_Evaluation_Report.pdf',
+        filename: 'TMX_AI_Tool_Evaluation_Report.pdf',
         image: { type: 'jpeg' as const, quality: 0.98 },
         html2canvas: {
           scale: 2,

@@ -49,7 +49,7 @@ function AppContent() {
           borderTop: '1px solid rgba(51, 65, 85, 0.3)',
         }}
       >
-        IMAX Enterprise AI Tool Evaluator — Proof of Concept · Built for internal evaluation purposes only
+        TMX Enterprise AI Tool Evaluator — Proof of Concept · Built for internal evaluation purposes only
       </footer>
     </div>
   );

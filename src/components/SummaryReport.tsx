@@ -230,7 +230,7 @@ export default function SummaryReport() {
                       letterSpacing: '1px'
                     }}
                   >
-                    IMAX
+                    TMX
                   </div>
                   <div style={{ fontSize: '1.2rem', fontWeight: 700, color: '#f1f5f9', letterSpacing: '-0.02em' }}>
                     Enterprise
@@ -242,7 +242,7 @@ export default function SummaryReport() {
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px', fontSize: '0.85rem' }}>
                   <div>
                     <div style={{ color: 'var(--color-text-muted)', marginBottom: '4px' }}>Prepared for</div>
-                    <div style={{ fontWeight: 600, color: 'var(--color-text-primary)' }}>IMAX Corporation</div>
+                    <div style={{ fontWeight: 600, color: 'var(--color-text-primary)' }}>TMX Corporation</div>
                   </div>
                   <div>
                     <div style={{ color: 'var(--color-text-muted)', marginBottom: '4px' }}>Prepared by</div>

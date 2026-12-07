@@ -73,7 +73,7 @@ export default function Header({ activeTab, onTabChange }: HeaderProps) {
                   lineHeight: 1.2,
                 }}
               >
-                <span className="gradient-text">IMAX Enterprise</span>{' '}
+                <span className="gradient-text">TMX Enterprise</span>{' '}
                 <span style={{ color: '#f1f5f9' }}>AI Tool Evaluator</span>
               </h1>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginTop: '3px' }}>
